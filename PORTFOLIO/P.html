@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamar Zarrouki - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav>
+        <div class="nav-wrapper">
+            <div class="nav-logo">Kamar Zarrouki</div>
+            <ul class="nav-menu" id="menuList">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#education">Formation</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#career">Objectif professionnel</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="page-box">
+
+     
+            <header id="home">
+                <h1 class="greeting">Hello, I am <span class="full-name">Kamar Zarrouki</span></h1>
+                <p class="intro-text">
+                    Née le 2 mai 2005 à Bizerte, Tunisie.<br><br>
+                    Étudiante en 2ᵉ année de Licence en Informatique de Gestion (LIG3) à l’Institut Supérieur de Gestion (ISG) de Bizerte, spécialisée en <strong>Business Intelligence</strong>.<br><br>
+                    Passionnée par la transformation de données brutes en insights exploitables, la découverte de patterns cachés et la contribution à la prise de décision stratégique en entreprise.
+                </p>
+
+                <div class="photo-box">
+                    <div class="photo-shape"></div>
+                    <img src="ma-photo.jpg" alt="Kamar Zarrouki" class="profile-photo">
+                </div>
+            </header>
+
+ 
+            <section class="section" id="about">
+                <h2 class="section-heading">À propos de moi</h2>
+                <p>Curieuse et rigoureuse, je suis motivée par l'intersection entre compétences techniques et enjeux économiques/stratégiques. Mon choix de la Business Intelligence repose sur une passion pour :</p>
+                <ul class="list" style="margin: 30px 0;">
+                    <li>Transformer des données brutes en insights exploitables</li>
+                    <li>Découvrir des patterns cachés et résoudre des problèmes complexes</li>
+                    <li>Contribuer à la prise de décision stratégique</li>
+                    <li>Travailler en collaboration avec différents services</li>
+                </ul>
+                <p><strong>Qualités :</strong> Curiosité, rigueur, esprit d’équipe, capacité d’adaptation, créativité (notamment en visualisation de données).</p>
+                <p><strong>Défauts en amélioration :</strong> Perfectionnisme (géré avec checklists), tendance à trop analyser, difficulté à déléguer, exigence envers moi-même.</p>
+                <p><strong>Loisirs :</strong> Lecture, échecs, dessin, veille technologique.</p>
+            </section>
+
+
+            <section class="section" id="education">
+                <div class="two-columns">
+                    <div>
+                        <h2 class="section-heading">Formation</h2>
+                        <div class="edu-item">
+                            <strong>Institut Supérieur de Gestion (ISG) Bizerte | 2023 → en cours</strong>
+                            <span>Licence en Informatique de Gestion - Spécialisation Business Intelligence</span>
+                        </div>
+                        <div class="edu-item">
+                            <strong>Lycée Bach Hamba, Bizerte | 2023-2024</strong>
+                            <span>Baccalauréat Sciences Économiques et Gestion - Mention Bien</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="section-heading">Langues</h2>
+                        <div class="lang">Arabe <span>Langue maternelle</span></div>
+                        <div class="lang">Français <span>Courant</span></div>
+                        <div class="lang">Anglais <span>Opérationnel</span></div>
+                        <div class="lang">Espagnol <span>Niveau scolaire</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="tools">
+                <h2 class="section-heading">Logiciels & Outils</h2>
+                <div class="tools-grid">
+                    <div class="tool">
+                        <div class="tool-icon"><i class="fas fa-table"></i></div>
+                        <div>Microsoft Excel</div>
+                        <div class="bar"><div class="fill" style="width:95%"></div></div>
+                        <small>Analyse & modélisation avancée</small>
+                    </div>
+                    <div class="tool">
+                        <div class="tool-icon"><i class="fas fa-file-powerpoint"></i></div>
+                        <div>PowerPoint</div>
+                        <div class="bar"><div class="fill" style="width:85%"></div></div>
+                    </div>
+                    <div class="tool">
+                        <div class="tool-icon"><i class="fas fa-file-word"></i></div>
+                        <div>Microsoft Word</div>
+                        <div class="bar"><div class="fill" style="width:90%"></div></div>
+                    </div>
+                    <div class="tool">
+                        <div class="tool-icon"><i class="fas fa-code"></i></div>
+                        <div>Python</div>
+                        <div class="bar"><div class="fill" style="width:70%"></div></div>
+                        <small>Scripting & analyse de données</small>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="skills">
+                <h2 class="section-heading">Compétences</h2>
+                <div class="two-columns">
+                    <div>
+                        <h3 class="sub-heading">Techniques</h3>
+                        <ul class="list">
+                            <li>Analyse de données</li>
+                            <li>Modélisation et visualisation</li>
+                            <li>Business Intelligence</li>
+                            <li>Résolution de problèmes complexes</li>
+                            <li>Programmation (Python, C, HTML)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="sub-heading">Soft Skills</h3>
+                        <ul class="list">
+                            <li>Curiosité et rigueur</li>
+                            <li>Esprit d'équipe</li>
+                            <li>Adaptabilité</li>
+                            <li>Créativité</li>
+                            <li>Autonomie</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+      
+            <section class="section" id="career">
+                <h2 class="section-heading">Objectif professionnel</h2>
+                <p class="center"><strong>Métier idéal :</strong> Analyste Business Intelligence</p>
+                <p class="center">
+                    <strong>Missions principales :</strong><br>
+                    • Collecte et analyse de données<br>
+                    • Préparation de rapports clairs<br>
+                    • Conseil stratégique basé sur des données<br>
+                    • Optimisation des processus métier
+                </p>
+                <p class="center">
+                    <strong>Environnement :</strong> Équipe collaborative, outils modernes, apprentissage continu.<br>
+                    <strong>Exemple :</strong> Wevioo (BI et transformation digitale)
+                </p>
+                <p class="center italic">
+                    Vision : Devenir une analyste BI compétente apportant une réelle valeur ajoutée aux entreprises grâce à l’intelligence des données.
+                </p>
+            </section>
+
+       
+            <section class="section" id="contact">
+                <h2 class="section-heading">Contact</h2>
+                <div class="contact-grid">
+                    <div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:kamarzarrouk@gmail.com">kamarzarrouk@gmail.com</a></div>
+                    <div class="contact-item"><i class="fas fa-phone"></i><span>+216 29 515 392</span></div>
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Bizerte, Tunisie</span></div>
+                    <div class="contact-item"><i class="fab fa-github"></i><a href="https://github.com/kamar255" target="_blank">https://github.com/kamar255</a></div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
